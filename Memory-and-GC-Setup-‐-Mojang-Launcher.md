@@ -6,7 +6,7 @@ To set the memory and garbage collector settings in the Mojang launcher, follow 
 4. Add `-Xmx6G -Xms6G -XX:+UseZGC` to the JVM arguments
 5. Click "Save"
 
-If you'd like to allocate more or less memory, change both of the 6s to the desired value in GB. A minimum of 6 GB is recommended for ZGC. If the JVM arguments box already contains some stuff, simply add the above arguments to the end, preceded by a space.
+If you'd like to allocate more or less memory, change both of the 6s in the JVM arguments to the desired value in GB. A minimum of 6 GB is recommended for ZGC. If the JVM arguments box already contains some stuff, simply add the above arguments to the end, preceded by a space.
 
 ![](https://qimg.techjargaming.com/i/uymWgw8V.png)
 ![](https://qimg.techjargaming.com/i/hRg1AIjH.png)
