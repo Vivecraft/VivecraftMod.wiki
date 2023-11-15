@@ -1,0 +1,3 @@
+Garbage collection is the technique Java uses to clean up unused data in memory. Java's default garbage collector (currently G1GC on Java 17) is not optimal for use with Minecraft in VR, as it can have fairly high pause times which manifest as hitches and frame drops. Through much testing, we have determined that the best one for minimizing hitching is ZGC. The guides below will detail how to configure your launcher to use it, as well as set a suitable amount of memory for it to work properly.
+
+TODO
