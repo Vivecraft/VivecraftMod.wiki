@@ -1,4 +1,4 @@
-To set the memory and garbage collector settings in the Mojang launcher, follow these steps:
+To set the memory and garbage collector settings in the Mojang/Vanilla launcher, follow these steps:
 
 1. Go to the "Installations" tab
 2. Click the ellipsis (...) on the desired installation, then click "Edit"
