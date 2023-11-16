@@ -2,4 +2,4 @@
 * [[Memory and GC Setup]]
   * [[Mojang/Vanilla Launcher|Memory and GC Setup ‐ Mojang Launcher]]
   * [[Modrinth App|Memory and GC Setup ‐ Modrinth App]]
-  * [[Prism Lancher, MultiMC, ...|Memory and GC Setup ‐ Prism Launcher, MultiMC, etc.]]
+  * [[Prism Launcher, MultiMC, ...|Memory and GC Setup ‐ Prism Launcher, MultiMC, etc.]]
