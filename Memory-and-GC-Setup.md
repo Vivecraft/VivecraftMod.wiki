@@ -6,4 +6,6 @@ Garbage collection is the technique Java uses to clean up unused data in memory.
 
 [[Guide for Prism Launcher, MultiMC, and other forks|Memory and GC Setup ‐ Prism Launcher, MultiMC, etc.]]
 
+[[Guide for CurseForge App|Memory and GC Setup ‐ CurseForge App]]
+
 It is advised **not** to combine the JVM arguments from the above guides with arguments from other guides you might find elsewhere. These alone have given the best results in our testing. Also of note, is that ZGC can be very CPU intensive, so it may actually make performance worse if you have a very old or low-end CPU with less than 4 cores and 8 threads.
