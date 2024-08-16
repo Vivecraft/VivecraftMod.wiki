@@ -11,5 +11,6 @@ To set the memory and garbage collector settings on the CurseForge app, select t
 Please be aware that the `-XX:+UseZGC` argument will apply to **all** instances on this launcher, as it cannot be set per-instance.
 
 ![](https://qimg.techjargaming.com/i/rFmtZYMv.png)
-![]()
-![]()
+![](https://qimg.techjargaming.com/i/xZQY09d4.png)
+![](https://qimg.techjargaming.com/i/ZeW6g26w.png)
+![](https://qimg.techjargaming.com/i/XgIzQHBC.png)
