@@ -8,7 +8,7 @@ To set the memory and garbage collector settings on the CurseForge app, select t
 6. Go to the Minecraft settings under "Game Specific"
 7. Add `-XX:+UseZGC` to the Additional Arguments
 
-Please be aware that the additional arguments will apply to **all** instances on this launcher, as it cannot be set per-instance.
+Please be aware that the additional arguments will apply to *all* instances on this launcher, as it cannot be set per-instance.
 
 ![](https://qimg.techjargaming.com/i/rFmtZYMv.png)
 ![](https://qimg.techjargaming.com/i/xZQY09d4.png)
