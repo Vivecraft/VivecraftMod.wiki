@@ -3,3 +3,4 @@
   * [[Mojang/Vanilla Launcher|Memory and GC Setup ‐ Mojang Launcher]]
   * [[Modrinth App|Memory and GC Setup ‐ Modrinth App]]
   * [[Prism Launcher, MultiMC, ...|Memory and GC Setup ‐ Prism Launcher, MultiMC, etc.]]
+  * [[CurseForge App|Memory and GC Setup ‐ CurseForge App]]
