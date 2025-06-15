@@ -6,4 +6,4 @@ Some option names may appear to be vague and missing context. This is because co
 
 If you see a `§` in the text, that and the character immediately after it make a format code. Minecraft uses these to color or stylize text, you can [read about them on the Minecraft wiki](https://minecraft.gamepedia.com/Formatting_codes) to understand the intent. Feel free to insert format codes to stylize text as you see fit.
 
-If you're not sure about a particular translation, feel free to join our [Discord server](https://discord.gg/eCZvCVe) and ask about it.
+If you're not sure about a particular translation, feel free to [join our Discord server](https://discord.gg/eCZvCVe) and ask about it.
