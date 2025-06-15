@@ -5,3 +5,4 @@
   * [[CurseForge App|Memory and GC Setup ‐ CurseForge App]]
   * [[Prism Launcher, MultiMC, ...|Memory and GC Setup ‐ Prism Launcher, MultiMC, etc.]]
 * [[Shaders integration]]
+* [[Localization]]
