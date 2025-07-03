@@ -1,0 +1,6 @@
+You can find the full javadoc for the VRAPI [here](https://vivecraft.github.io/javadoc/org/vivecraft/api/VRAPI.html).
+
+Allows to interact with the common side of Vivecraft, that are the same on client and server:
+- check if a player is playing in VR with [`isVRPlayer`](https://vivecraft.github.io/javadoc/org/vivecraft/api/VRAPI.html#isVRPlayer(Player))
+- get a players VR data with [`getVRPose`](https://vivecraft.github.io/javadoc/org/vivecraft/api/VRAPI.html#getVRPose(Player)), this includes [body part poses](https://vivecraft.github.io/javadoc/org/vivecraft/api/data/VRPose.html#getBodyPartData(org.vivecraft.api.data.VRBodyPart)), and flags if the player is in [seated mode](https://vivecraft.github.io/javadoc/org/vivecraft/api/data/VRPose.html#isSeated()) or [left handed](https://vivecraft.github.io/javadoc/org/vivecraft/api/data/VRPose.html#isLeftHanded())
+- get a payers VR data of previous ticks with [`getHistoricalVRPoses`](https://vivecraft.github.io/javadoc/org/vivecraft/api/VRAPI.html#getHistoricalVRPoses(Player))

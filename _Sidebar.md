@@ -6,3 +6,8 @@
   * [[Prism Launcher, MultiMC, ...|Memory and GC Setup ‐ Prism Launcher, MultiMC, etc.]]
 * [[Shaders integration]]
 * [[Localization]]
+* [[Mod API]]
+  * [[VRClientAPI|Mod API - VRClientAPI]]
+  * [[VRRenderingAPI|Mod API - VRRenderingAPI]]
+  * [[VRAPI|Mod API - VRAPI]]
+  * [[VRServerAPI|Mod API - VRServerAPI]]
