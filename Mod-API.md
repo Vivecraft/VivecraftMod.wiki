@@ -18,6 +18,8 @@ The dependencies differ slightly between MC version and mod loader.
 ### Dependencies needed on all platforms:
 ```
 runtimeOnly "com.illposed.osc:javaosc-core:0.9" 
+runtimeOnly "com.github.bhaptics:tact-java:0.1.4" 
+runtimeOnly "org.java-websocket:Java-WebSocket:1.5.1" 
 ```
 We also need mixin extras `0.4.1+`, if your modloader doesn't include that you need to add it manually. choose the one for your modloader.
 
